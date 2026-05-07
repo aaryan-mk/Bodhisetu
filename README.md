@@ -49,7 +49,7 @@ Both versions are available on HuggingFace and via the tar download below.
 
 ## Download
 
-- **Full dataset (tar):** https://objectstore.e2enetworks.net/indic-culture/releases/bodhisetu-v1.tar.gz
+- **Full dataset (tar, ~459 GB):** https://objectstore.e2enetworks.net/indic-culture/releases/bodhisetu-v1.tar.gz
 - **SHA-256:** https://objectstore.e2enetworks.net/indic-culture/releases/bodhisetu-v1.tar.gz.sha256
 - **HuggingFace:** https://huggingface.co/datasets/51Hypers/Bodhisetu
 - **Croissant metadata (with RAI):** https://huggingface.co/datasets/51Hypers/Bodhisetu/resolve/main/croissant.json
